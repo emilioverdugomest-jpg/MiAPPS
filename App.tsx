@@ -1,4 +1,5 @@
 import React from 'react';
+
 import {
   View,
   Text,
@@ -12,30 +13,30 @@ export default function App() {
   return (
     <View style={styles.container}>
 
-      <Text style={styles.institucion}>
-        MI INSTITUCIÓN
+      <Text style={styles.titulo}>
+        Mi agenda
       </Text>
 
-      <Text style={styles.bienvenida}>
-        ¡Bienvenido!
+      <Text style={styles.nombre}>
+        Emilio
       </Text>
 
       <Text style={styles.descripcion}>
-        Nos alegra tenerte aquí.
-        Conoce nuestros servicios académicos.
+        Bienvenido a tu agenda personal.
+        Selecciona una opción:
       </Text>
 
       <TouchableOpacity
         style={styles.boton}
         onPress={() =>
           Alert.alert(
-            'Oferta académica',
-            'Conoce nuestras carreras y programas académicos.'
+            'Clases',
+            'Aquí puedes consultar tus clases y materias.'
           )
         }
       >
         <Text style={styles.textoBoton}>
-          Oferta académica
+          Clases
         </Text>
       </TouchableOpacity>
 
@@ -43,13 +44,13 @@ export default function App() {
         style={styles.boton}
         onPress={() =>
           Alert.alert(
-            'Horarios',
-            'Consulta los horarios de clases de nuestra institución.'
+            'Actividades',
+            'Aquí puedes consultar tus actividades pendientes.'
           )
         }
       >
         <Text style={styles.textoBoton}>
-          Horarios
+          Actividades
         </Text>
       </TouchableOpacity>
 
@@ -57,13 +58,13 @@ export default function App() {
         style={styles.boton}
         onPress={() =>
           Alert.alert(
-            'Contacto',
-            'Puedes comunicarte con nuestra institución para más información.'
+            'Recordatorios',
+            'No olvides revisar tus tareas y compromisos.'
           )
         }
       >
         <Text style={styles.textoBoton}>
-          Contacto
+          Recordatorios
         </Text>
       </TouchableOpacity>
 
@@ -72,42 +73,49 @@ export default function App() {
 }
 
 const styles = StyleSheet.create({
+
   container: {
     flex: 1,
-    backgroundColor: '#F3F6FA',
+    backgroundColor: '#F2F5FA',
     justifyContent: 'center',
     alignItems: 'center',
     padding: 25,
   },
-  institucion: {
-    fontSize: 28,
+
+  titulo: {
+    fontSize: 32,
     fontWeight: 'bold',
-    color: '#123B68',
-    marginBottom: 35,
+    color: '#173B68',
+    marginBottom: 15,
   },
-  bienvenida: {
-    fontSize: 30,
+
+  nombre: {
+    fontSize: 22,
+    color: '#2563EB',
     fontWeight: 'bold',
-    color: '#183B60',
-    marginBottom: 12,
+    marginBottom: 15,
   },
+
   descripcion: {
     fontSize: 16,
     color: '#526477',
     textAlign: 'center',
     marginBottom: 35,
   },
+
   boton: {
     backgroundColor: '#2563EB',
     width: '100%',
-    padding: 17,
+    padding: 18,
     borderRadius: 12,
-    marginBottom: 15,
+    marginBottom: 18,
     alignItems: 'center',
   },
+
   textoBoton: {
     color: '#FFFFFF',
-    fontSize: 17,
+    fontSize: 18,
     fontWeight: 'bold',
   },
+
 });
